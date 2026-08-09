@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="sr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fabrika coffee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="#" class="logo" data-i18n="logo">fabrika coffee</a>
+            
+            <nav class="main-nav">
+                <a href="#about" data-i18n="nav_about">O nama</a>
+                <a href="#menu" data-i18n="nav_menu">Meni</a>
+                <a href="#specialty" data-i18n="nav_specialty">Specijalitet</a>
+                <a href="#locations" data-i18n="nav_locations">Lokacije</a>
+                <a href="#contact" data-i18n="nav_contact">Kontakt</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="sr">SR</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                </div>
+                <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" class="btn-glovo-sm" target="_blank" rel="noopener">Glovo</a>
+                <button class="burger-menu" aria-label="Toggle menu" id="burgerToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNav">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-link" data-i18n="nav_about">O nama</a>
+            <a href="#menu" class="mobile-link" data-i18n="nav_menu">Meni</a>
+            <a href="#specialty" class="mobile-link" data-i18n="nav_specialty">Specijalitet</a>
+            <a href="#locations" class="mobile-link" data-i18n="nav_locations">Lokacije</a>
+            <a href="#contact" class="mobile-link" data-i18n="nav_contact">Kontakt</a>
+        </nav>
+        <div class="mobile-nav-footer">
+            <div class="lang-switcher mobile-lang">
+                <button class="lang-btn active" data-lang="sr">SR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="ru">RU</button>
+            </div>
+            <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="hero_cta_secondary">Naruči putem Glova</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-eyebrow" data-i18n="hero_eyebrow">Specijalitet kafa</span>
+                    <h1 class="hero-title" data-i18n="hero_title">fabrika coffee</h1>
+                    <p class="hero-subtitle" data-i18n="hero_subtitle">Vrhunska kafa, svježe pecivo i opuštena atmosfera u Podgorici i Herceg Novom.</p>
+                    
+                    <div class="hero-cta-group">
+                        <a href="#menu" class="btn btn-primary" data-i18n="hero_cta_primary">Pogledaj meni</a>
+                        <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" class="btn btn-secondary" target="_blank" rel="noopener" data-i18n="hero_cta_secondary">Naruči putem Glova</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/img_01.jpg" alt="Ais-kofe sa ledom" class="hero-img">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floating Widget -->
+            <div class="hero-widget container">
+                <div class="widget-card">
+                    <div class="widget-info">
+                        <span class="widget-dot"></span>
+                        <span data-i18n="widget_locations_text">5 lokacija (Podgorica & Herceg Novi)</span>
+                    </div>
+                    <div class="widget-actions">
+                        <a href="#locations" class="widget-link" data-i18n="widget_btn_locations">Izaberi lokaciju</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container about-container">
+                <div class="about-text-col">
+                    <h2 class="section-heading" data-i18n="about_heading">O nama</h2>
+                    <div class="about-description">
+                        <p data-i18n="about_desc_1">U srcu Crne Gore stvaramo prostor gdje se susreću strast prema vrhunskom zrnu, zanatsko umijeće i topla energija gradova u kojima živimo.</p>
+                        <p data-i18n="about_desc_2">Veliki prozori, miris svježe pečenih kroasana, sunčevi zraci i pažljivo odabrana muzika čine svaku šoljicu kafe posebnim ritualom.</p>
+                    </div>
+                </div>
+                <div class="about-collage">
+                    <div class="collage-item img-tall">
+                        <img src="assets/img_02.jpg" alt="Vitrina sa pecivima i zrnima" loading="lazy">
+                    </div>
+                    <div class="collage-item img-wide">
+                        <img src="assets/img_05.jpg" alt="Enterijer kafeterije" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <div class="menu-header-wrap">
+                    <h2 class="section-heading" data-i18n="menu_heading">Meni</h2>
+                    <p class="menu-sub" data-i18n="menu_sub">Istražite našu pažljivo kreiranu ponudu napitaka, peciva i opreme.</p>
+                </div>
+
+                <!-- Category Navigation -->
+                <div class="menu-categories-wrapper">
+                    <div class="menu-categories" id="menuCategories">
+                        <button class="cat-btn active" data-category="кофе" data-i18n="cat_coffee">Kafa</button>
+                        <button class="cat-btn" data-category="кофе со вкусами" data-i18n="cat_flavored">Hladna i Slatka Kafa</button>
+                        <button class="cat-btn" data-category="кофе фильтр" data-i18n="cat_filter">Filter i V60</button>
+                        <button class="cat-btn" data-category="чай" data-i18n="cat_tea">Čaj</button>
+                        <button class="cat-btn" data-category="безалкогольные напитки" data-i18n="cat_drinks">Sokovi i Vode</button>
+                        <button class="cat-btn" data-category="алкоголь" data-i18n="cat_alcohol">Alkohol</button>
+                        <button class="cat-btn" data-category="вино" data-i18n="cat_wine">Vino</button>
+                        <button class="cat-btn" data-category="добавки" data-i18n="cat_additions">Dodaci</button>
+                        <button class="cat-btn" data-category="еда" data-i18n="cat_food">Hrana i Peciva</button>
+                        <button class="cat-btn" data-category="kafe i opreme" data-i18n="cat_equipment">Kafa u Zrnu i Oprema</button>
+                    </div>
+                </div>
+
+                <!-- Menu Items Grid -->
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Dynamic Items Injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Specialty Experience (WOW-Moment) -->
+        <section id="specialty" class="specialty-section">
+            <div class="specialty-bg-container">
+                <img src="assets/img_03.jpg" alt="V60 Porivanje" class="specialty-bg-img" id="specialtyBg">
+                <div class="specialty-grain"></div>
+            </div>
+            <div class="container specialty-container">
+                <div class="specialty-intro">
+                    <h2 class="section-heading" data-i18n="specialty_heading">Specijalitet kafa i oprema</h2>
+                    <p data-i18n="specialty_body">Otkrijte naš svijet pažljivo odabranih zrna, alternativnih metoda pripreme i profesionalne opreme za pripremu savršene kafe kod kuće.</p>
+                </div>
+
+                <div class="specialty-cards-grid">
+                    <!-- Card 1: Kenya -->
+                    <div class="spec-card parallax-card" data-speed="1">
+                        <div class="spec-badge">Microlot</div>
+                        <h3>Kenya Muthigi - Ini Microlot</h3>
+                        <p class="spec-price">10.00€ / 100gr</p>
+                        <p class="spec-desc" data-i18n="spec_kenya_desc">Regija: Kirinyaga; Sorte: SL-28, Ruiru 11; Note: citrus, zelena jabuka, karamela, bijela čokolada; Tijelo: srednje; Kisjelost: visoka; Proces: prani; Nadmorska visina: 1600m; Prženje: srednje</p>
+                    </div>
+
+                    <!-- Card 2: Columbia -->
+                    <div class="spec-card parallax-card" data-speed="2">
+                        <div class="spec-badge">Microlot</div>
+                        <h3>Columbia Narino</h3>
+                        <p class="spec-price">12.80€ / 100gr</p>
+                        <p class="spec-desc" data-i18n="spec_columbia_desc">Regija: Narino; Sorte: Caturra i Catuai; Note: Cimet, kardamom, suvo voće, brusnica; Tijelo: srednje; Kisjelost: srednja; Proces: prani; Nadmorska visina: 1600-1800m; Prženje: srednje</p>
+                    </div>
+
+                    <!-- Card 3: Hario Equipment -->
+                    <div class="spec-card parallax-card" data-speed="1.5">
+                        <div class="spec-badge" data-i18n="spec_eq_badge">Oprema</div>
+                        <h3>Hario V60 Ceramic Dripper & Shizuku</h3>
+                        <p class="spec-price">27.50€ - 75.00€</p>
+                        <p class="spec-desc" data-i18n="spec_eq_desc">Vrhunska japanska oprema za kućno filtriranje i slow drip pripremu kafe.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Locations Section -->
+        <section id="locations" class="locations-section">
+            <div class="container">
+                <h2 class="section-heading" data-i18n="locations_heading">Naše lokacije</h2>
+                
+                <div class="locations-grid">
+                    <!-- Location 1 -->
+                    <div class="location-card">
+                        <div class="loc-badge">Podgorica</div>
+                        <h3>Bracana Bracanovića</h3>
+                        <p class="loc-address">bb Bracana Bracanovića, Podgorica 81000, Crna Gora</p>
+                        <a href="https://maps.google.com/?q=bb+Bracana+Bracanovica,+Podgorica+81000" target="_blank" rel="noopener" class="btn-route" data-i18n="route_btn">Pogledaj na mapi</a>
+                    </div>
+                    <!-- Location 2 -->
+                    <div class="location-card">
+                        <div class="loc-badge">Podgorica</div>
+                        <h3>Moskovska</h3>
+                        <p class="loc-address">27 Moskovska, Podgorica 81000, Crna Gora</p>
+                        <a href="https://maps.google.com/?q=27+Moskovska,+Podgorica+81000" target="_blank" rel="noopener" class="btn-route" data-i18n="route_btn">Pogledaj na mapi</a>
+                    </div>
+                    <!-- Location 3 -->
+                    <div class="location-card">
+                        <div class="loc-badge">Podgorica</div>
+                        <h3>Novaka Miloševa</h3>
+                        <p class="loc-address">23 Novaka Miloševa, Podgorica 81000, Crna Gora</p>
+                        <a href="https://maps.google.com/?q=23+Novaka+Miloseva,+Podgorica+81000" target="_blank" rel="noopener" class="btn-route" data-i18n="route_btn">Pogledaj na mapi</a>
+                    </div>
+                    <!-- Location 4 -->
+                    <div class="location-card">
+                        <div class="loc-badge">Podgorica</div>
+                        <h3>Bulevar Ivana Crnojevića</h3>
+                        <p class="loc-address">C7V7+8H9, Bulevar Ivana Crnojevića, Podgorica, Crna Gora</p>
+                        <a href="https://maps.google.com/?q=Bulevar+Ivana+Crnojevica,+Podgorica" target="_blank" rel="noopener" class="btn-route" data-i18n="route_btn">Pogledaj na mapi</a>
+                    </div>
+                    <!-- Location 5 -->
+                    <div class="location-card">
+                        <div class="loc-badge">Herceg Novi</div>
+                        <h3>Njegoševa</h3>
+                        <p class="loc-address">13 Njegoševa, Herceg - Novi 85340, Crna Gora</p>
+                        <a href="https://maps.google.com/?q=13+Njegoseva,+Herceg+Novi+85340" target="_blank" rel="noopener" class="btn-route" data-i18n="route_btn">Pogledaj na mapi</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container contact-container">
+                <div class="contact-header">
+                    <h2 class="section-heading" data-i18n="contact_heading">Kontakt</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Glovo Card -->
+                    <div class="contact-card-banner">
+                        <div class="glovo-icon-wrap">
+                            <span class="glovo-badge-txt">GLOVO</span>
+                        </div>
+                        <h3 data-i18n="contact_delivery_title">Naruči kući ili u kancelariju</h3>
+                        <p data-i18n="contact_delivery_sub">Dostavljamo vaš omiljeni espresso, kroasane i kafu u zrnu direktno na vrata.</p>
+                        <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="hero_cta_secondary">Naruči putem Glova</a>
+                    </div>
+
+                    <!-- Direct Connect Card -->
+                    <div class="contact-card-info">
+                        <div class="info-row">
+                            <span class="info-label" data-i18n="contact_phone_label">Telefon</span>
+                            <a href="tel:+38269990922" class="info-val">+382 69 990 922</a>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Instagram</span>
+                            <a href="https://www.instagram.com/fabrikacoffeecg?igsh=MWw1bjM3cmU0ZW1ldA==" target="_blank" rel="noopener" class="info-val">@fabrikacoffeecg</a>
+                        </div>
+                        <div class="info-row address-summary">
+                            <span class="info-label" data-i18n="contact_address_label">Adresa</span>
+                            <span class="info-val" data-i18n="contact_address_text">Podgorica (4 lokacije) & Herceg Novi (1 lokacija)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky Mobile Actions -->
+    <div class="sticky-mobile-actions">
+        <a href="#menu" class="sticky-btn" data-i18n="sticky_menu">Meni</a>
+        <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" class="sticky-btn accent" target="_blank" rel="noopener">Glovo</a>
+        <a href="tel:+38269990922" class="sticky-btn" data-i18n="sticky_call">Poziv</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-logo" data-i18n="logo">fabrika coffee</div>
+            
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/fabrikacoffeecg?igsh=MWw1bjM3cmU0ZW1ldA==" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" target="_blank" rel="noopener">Glovo</a>
+            </div>
+
+            <p class="footer-copy" data-i18n="footer_copy">© fabrika coffee. Sva prava zadržana.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
